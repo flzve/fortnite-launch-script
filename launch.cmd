@@ -9,4 +9,6 @@ GOTO :search
 :found
 "%SystemRoot%\System32\taskkill.exe" /F /IM EpicGamesLauncher.exe
 "%SystemRoot%\System32\taskkill.exe" /F /IM EpicWebHelper.exe
+"%SystemRoot%\System32\timeout.exe" /T 10 /NOBREAK
+"%SystemRoot%\System32\taskkill.exe" /F /IM CrashReportClient.exe
 exit
